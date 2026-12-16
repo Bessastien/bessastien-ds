@@ -1,0 +1,109 @@
+/*
+ * bessastien-ds : jetons de design.
+ * Style « pâte à modeler pastel » : formes douces, couleurs bonbon, éléments penchés, sans relief dur.
+ * Polices attendues : Coiny (titres) et Outfit (texte), voir README.
+ */
+:root {
+  /* Palette de base */
+  --bs-peach: #ffd9c7;
+  --bs-mint: #c9f4df;
+  --bs-lilac: #e4d9ff;
+  --bs-butter: #ffefb0;
+  --bs-sky: #cfe4ff;
+  --bs-tomato: #ff8e6a;
+  --bs-ink: #1b1442;
+  --bs-ink-soft: #4a3f86;
+  --bs-paper: #fff6fb;
+  --bs-white: #ffffff;
+
+  /* Rôles */
+  --bs-bg: var(--bs-paper);
+  --bs-surface: var(--bs-white);
+  --bs-surface-sunken: #f3eeff;
+  --bs-text: var(--bs-ink);
+  --bs-text-muted: var(--bs-ink-soft);
+  --bs-on-pastel: var(--bs-ink);
+  --bs-accent: var(--bs-tomato);
+  --bs-line: var(--bs-lilac);
+  --bs-focus: var(--bs-ink);
+  --bs-danger: #a23c1c;
+  --bs-danger-bg: #fff1ec;
+
+  /* Typographie */
+  --bs-font-display: 'Coiny', 'Arial Rounded MT Bold', system-ui, sans-serif;
+  --bs-font-body: 'Outfit', system-ui, sans-serif;
+  --bs-text-xs: 0.8125rem;
+  --bs-text-sm: 0.9375rem;
+  --bs-text-md: 1rem;
+  --bs-text-lg: 1.125rem;
+  --bs-title-sm: 1.625rem;
+  --bs-title-md: 2.75rem;
+  --bs-title-lg: 4.5rem;
+  --bs-title-xl: 7rem;
+
+  /* Espacements (base 4 px) */
+  --bs-space-1: 4px;
+  --bs-space-2: 8px;
+  --bs-space-3: 12px;
+  --bs-space-4: 16px;
+  --bs-space-5: 24px;
+  --bs-space-6: 32px;
+  --bs-space-7: 48px;
+  --bs-space-8: 64px;
+
+  /* Formes : jamais deux coins identiques sur une carte */
+  --bs-radius-pill: 999px;
+  --bs-radius-sm: 14px;
+  --bs-radius-md: 20px;
+  --bs-radius-lg: 32px;
+  --bs-radius-blob: 30px 38px 28px 34px;
+  --bs-radius-blob-alt: 38px 28px 36px 30px;
+
+  /* Inclinaisons */
+  --bs-tilt-none: 0deg;
+  --bs-tilt-sm: -1.5deg;
+  --bs-tilt-md: -2.5deg;
+  --bs-tilt-sm-alt: 1.5deg;
+
+  /* Ombres : toujours floues et légères */
+  --bs-shadow-soft: 0 8px 18px rgb(27 20 66 / 0.1);
+  --bs-shadow-float: 12px 16px 30px rgb(27 20 66 / 0.16);
+
+  /* Mouvement */
+  --bs-ease-elastic: cubic-bezier(0.3, 1.5, 0.6, 1);
+  --bs-ease-squish: cubic-bezier(0.3, 1.7, 0.45, 1);
+  --bs-ease-out: cubic-bezier(0.5, 0, 0.3, 1.2);
+  --bs-duration-fast: 160ms;
+  --bs-duration-md: 340ms;
+
+  color-scheme: light;
+}
+
+/* Mode nuit : pastels un peu plus soutenus sur fond prune */
+[data-theme='dark'] {
+  --bs-peach: #ffc9b3;
+  --bs-mint: #b5eed3;
+  --bs-lilac: #d4c6ff;
+  --bs-butter: #ffe79a;
+  --bs-sky: #bcd8ff;
+  --bs-bg: #1e1733;
+  --bs-surface: #2b2245;
+  --bs-surface-sunken: #3b2f6e;
+  --bs-text: #f6f0ff;
+  --bs-text-muted: #b9aedb;
+  --bs-on-pastel: #1e1733;
+  --bs-line: #3b2f6e;
+  --bs-focus: #ffd9c7;
+  --bs-danger: #ffb4a0;
+  --bs-danger-bg: #3a1f2e;
+  --bs-shadow-soft: 0 8px 18px rgb(0 0 0 / 0.3);
+  --bs-shadow-float: 12px 16px 30px rgb(0 0 0 / 0.35);
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --bs-duration-fast: 0ms;
+    --bs-duration-md: 0ms;
+  }
+}
