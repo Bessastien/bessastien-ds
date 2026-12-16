@@ -58,7 +58,7 @@ export type BsWallTone = 'peach' | 'mint' | 'lilac' | 'butter' | 'sky';
     :host([data-tone='butter']) { --bs-wall-bg: var(--bs-butter); --bs-wall-edge: var(--bs-butter-edge); --bs-wall-edge-2: var(--bs-butter-edge-2); }
     :host([data-tone='sky']) { --bs-wall-bg: var(--bs-sky); --bs-wall-edge: var(--bs-sky-edge); --bs-wall-edge-2: var(--bs-sky-edge-2); }
     .art { display: flex; margin-bottom: auto; }
-    .heading { font-family: var(--bs-font-display); font-size: 2.875rem; line-height: 1; }
+    .heading { font-family: var(--bs-font-display); font-size: var(--bs-wall-heading-size, 2.875rem); line-height: 1; }
     .text { font-size: var(--bs-text-md); line-height: 1.45; }
     .caption { font-size: var(--bs-text-sm); font-weight: 700; opacity: 0.75; }
     @media (prefers-reduced-motion: reduce) { :host { transition: none; } }
@@ -68,7 +68,7 @@ export class BsWall {
   readonly heading = input.required<string>();
   readonly tone = input<BsWallTone>('peach');
   readonly tilt = input('-2.5deg');
-  /** Hauteur minimale, pour aligner des murs de tailles différentes. */
+  /** Hauteur minimale, pour aligner des murs de tailles différentes. Taille du titre : variable CSS `--bs-wall-heading-size`. */
   readonly height = input('380px');
   /** Petite ligne en bas, par exemple l'adresse du site. */
   readonly caption = input<string>();
