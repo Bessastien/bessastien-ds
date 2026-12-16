@@ -1,0 +1,16 @@
+/* Pages de documentation : titres en Coiny, texte en Outfit, aux couleurs du DS */
+.sbdocs.sbdocs-wrapper { background: var(--bs-bg); }
+.sbdocs.sbdocs-content { font-family: var(--bs-font-body); color: var(--bs-text); }
+.sbdocs h1, .sbdocs h2, .sbdocs h3 {
+  font-family: var(--bs-font-display) !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+  border-bottom: 0 !important;
+  color: var(--bs-text) !important;
+}
+.sbdocs h1 { font-size: 3rem !important; line-height: 1.05 !important; }
+.sbdocs h2 { font-size: 1.75rem !important; margin-top: 40px !important; }
+.sbdocs p, .sbdocs li { font-family: var(--bs-font-body) !important; font-size: 1.0625rem !important; line-height: 1.6 !important; color: var(--bs-text) !important; }
+.sbdocs strong { font-weight: 700; }
+.sbdocs a:not(.bs-button) { color: var(--bs-text) !important; text-decoration-color: var(--bs-accent) !important; text-decoration-thickness: 3px !important; }
+.sbdocs .docs-story { border-radius: 24px !important; }

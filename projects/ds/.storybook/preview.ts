@@ -3,6 +3,9 @@ import addonA11y from '@storybook/addon-a11y';
 import addonDocs from '@storybook/addon-docs';
 import '../src/styles/tokens.css';
 import '../src/styles/base.css';
+import './docs.css';
+import { bsTheme } from './theme';
+import { DocsPage } from './docs-page';
 
 export default definePreview({
   addons: [addonA11y(), addonDocs()],
@@ -27,8 +30,13 @@ export default definePreview({
       return storyFn();
     },
   ],
+  tags: ['autodocs'],
   parameters: {
     layout: 'padded',
+    docs: { theme: bsTheme, page: DocsPage },
+    options: {
+      storySort: { order: ['Accueil', 'Fondations', 'Composants'] },
+    },
     backgrounds: { disable: true },
     controls: {
       matchers: {

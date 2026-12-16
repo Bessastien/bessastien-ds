@@ -10,5 +10,6 @@ export default defineMain({
     "@storybook/addon-a11y",
     "@storybook/addon-docs"
   ],
-  "framework": "@storybook/angular-vite"
+  "framework": "@storybook/angular-vite",
+  "staticDirs": ["./public"]
 });

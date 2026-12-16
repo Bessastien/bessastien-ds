@@ -21,9 +21,16 @@ const meta = preview.meta({
 });
 
 export const Souligne = meta.story({
+  name: 'Souligné',
   play: async ({ canvas, userEvent }) => {
-    await userEvent.click(canvas.getByRole('button', { name: 'English' }));
-    await expect(canvas.getByRole('button', { name: 'English' })).toHaveAttribute('aria-pressed', 'true');
+    await userEvent.click(canvas.getByRole('button', { name: /English/ }));
+    await expect(canvas.getByRole('button', { name: /English/ })).toHaveAttribute(
+      'aria-pressed',
+      'true',
+    );
   },
 });
-export const BadgesPenches = meta.story({ args: { variant: 'tilted' } });
+export const BadgesPenches = meta.story({
+  name: 'Badges penchés',
+  args: { variant: 'tilted' },
+});

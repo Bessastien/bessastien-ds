@@ -22,12 +22,15 @@ export interface BsLanguage {
           [class.is-current]="lang.code === current()"
           [attr.aria-pressed]="lang.code === current()"
           [attr.lang]="lang.code"
-          [attr.aria-label]="lang.label"
           [style.--bs-lang-tilt]="tilts[i % tilts.length]"
           [style.--bs-lang-bg]="tones[i % tones.length]"
           (click)="current.set(lang.code)"
         >
-          {{ variant() === 'tilted' ? lang.label : lang.code.toUpperCase() }}
+          @if (variant() === 'tilted') {
+            {{ lang.label }}
+          } @else {
+            {{ lang.code.toUpperCase() }}<span class="sr">{{ ' ' + lang.label }}</span>
+          }
         </button>
       }
     </div>
@@ -37,6 +40,7 @@ export interface BsLanguage {
   styles: `
     .list { display: flex; flex-wrap: wrap; gap: var(--bs-space-5); }
     .lang {
+      position: relative;
       min-height: 44px;
       padding: 0 2px;
       border: 0;
@@ -48,6 +52,7 @@ export interface BsLanguage {
       transition: border-color var(--bs-duration-fast) ease;
     }
     .lang.is-current { border-bottom-color: var(--bs-accent); }
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     :host([data-variant='tilted']) .list { gap: var(--bs-space-2); }
     :host([data-variant='tilted']) .lang {
       min-height: 40px;

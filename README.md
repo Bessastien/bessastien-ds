@@ -7,7 +7,8 @@ C'est une bibliothèque Angular (composants standalone, signals) avec sa vitrine
 ## Ce qu'il contient
 
 - **Jetons** (`styles/tokens.css`) : couleurs jour et nuit, polices, espacements, formes, inclinaisons, mouvement.
-- **Composants** : bouton, badge, interrupteur élastique, sélecteur de langue, carte, message, titre en pâte.
+- **Composants** : bouton, badge, interrupteur élastique, sélecteur de langue, onglets, champ, carte, mur, message, panneau du bas, chargement, logo, parcours, éboulis et titre en pâte.
+- **Storybook** à nos couleurs, avec une page d'accueil, une page de doc par composant et un bouton Jour/Nuit. Chaque histoire est testée, accessibilité comprise.
 
 ## Utiliser dans une application Angular
 
@@ -50,6 +51,7 @@ Il faut [Bun](https://bun.sh) et Node 24.15 ou plus.
 bun install
 bun run storybook        # vitrine sur http://localhost:6006
 bun run test             # tests unitaires
+bunx storybook tools --config-dir projects/ds/.storybook test run --a11y   # tests des histoires et de l'accessibilité
 bun run build            # construit la bibliothèque dans dist/ds
 ```
 

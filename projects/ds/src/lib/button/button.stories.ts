@@ -15,12 +15,22 @@ const meta = preview.meta({
   }),
 });
 
-export const Principal = meta.story({});
-export const Secondaire = meta.story({ args: { variant: 'secondary' } });
-export const Encre = meta.story({ args: { variant: 'ink' } });
-export const Contour = meta.story({ args: { variant: 'outline' } });
+export const Principal = meta.story({ name: 'Principal' });
+export const Secondaire = meta.story({
+  name: 'Secondaire',
+  args: { variant: 'secondary' },
+});
+export const Encre = meta.story({
+  name: 'Encre',
+  args: { variant: 'ink' },
+});
+export const Contour = meta.story({
+  name: 'Contour',
+  args: { variant: 'outline' },
+});
 
 export const TousLesBoutons = meta.story({
+  name: 'Tous les boutons',
   render: () => ({
     template: `
       <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">

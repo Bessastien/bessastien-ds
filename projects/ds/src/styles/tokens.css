@@ -16,6 +16,18 @@
   --bs-paper: #fff6fb;
   --bs-white: #ffffff;
 
+  /* Tranches des murs : deux teintes plus foncées par pastel */
+  --bs-peach-edge: #f2bda4;
+  --bs-peach-edge-2: #e5a88c;
+  --bs-mint-edge: #a9e6c8;
+  --bs-mint-edge-2: #8dd6b3;
+  --bs-lilac-edge: #cdbdfb;
+  --bs-lilac-edge-2: #b6a2f2;
+  --bs-butter-edge: #f5dd8a;
+  --bs-butter-edge-2: #e8cb6c;
+  --bs-sky-edge: #adcdf5;
+  --bs-sky-edge-2: #93bbeb;
+
   /* Rôles */
   --bs-bg: var(--bs-paper);
   --bs-surface: var(--bs-white);

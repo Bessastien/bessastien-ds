@@ -12,5 +12,8 @@ const meta = preview.meta({
   }),
 });
 
-export const Pilule = meta.story({});
-export const Bulle = meta.story({ args: { variant: 'bubble', title: 'Bien reçu !', detail: 'Je te réponds sous 48 h.' } });
+export const Pilule = meta.story({ name: 'Pilule' });
+export const Bulle = meta.story({
+  name: 'Bulle',
+  args: { variant: 'bubble', title: 'Bien reçu !', detail: 'Je te réponds sous 48 h.' },
+});

@@ -30,6 +30,12 @@ const meta = preview.meta({
   }),
 });
 
-export const Plate = meta.story({});
-export const Contour = meta.story({ args: { relief: 'outline', tone: 'mint', tilt: '1.5deg' } });
-export const CarteDerriere = meta.story({ args: { relief: 'stacked', tone: 'lilac', behindTone: 'butter' } });
+export const Plate = meta.story({ name: 'Plate' });
+export const Contour = meta.story({
+  name: 'Contour',
+  args: { relief: 'outline', tone: 'mint', tilt: '1.5deg' },
+});
+export const CarteDerriere = meta.story({
+  name: 'Carte derrière',
+  args: { relief: 'stacked', tone: 'lilac', behindTone: 'butter' },
+});

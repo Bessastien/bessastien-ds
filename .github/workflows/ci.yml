@@ -18,3 +18,5 @@ jobs:
       - run: bun run test -- --watch=false
       - run: bun run build
       - run: bun run build-storybook
+      - run: bunx playwright install --with-deps chromium
+      - run: bunx storybook tools --config-dir projects/ds/.storybook test run --a11y

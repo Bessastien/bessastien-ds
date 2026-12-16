@@ -12,5 +12,8 @@ const meta = preview.meta({
 });
 
 /** Passe la souris sur les lettres. */
-export const Signature = meta.story({});
-export const Phrase = meta.story({ args: { text: "Salut, moi c'est Sébastien." } });
+export const Signature = meta.story({ name: 'Signature' });
+export const Phrase = meta.story({
+  name: 'Phrase',
+  args: { text: "Salut, moi c'est Sébastien." },
+});

@@ -14,7 +14,7 @@ describe('BsLanguageSwitcher', () => {
     await fixture.whenStable();
 
     const buttons: HTMLButtonElement[] = Array.from(fixture.nativeElement.querySelectorAll('button'));
-    expect(buttons.map((b) => b.textContent?.trim())).toEqual(['FR', 'EN']);
+    expect(buttons.map((b) => b.textContent?.trim())).toEqual(['FR Français', 'EN English']);
     expect(buttons[0].getAttribute('aria-pressed')).toBe('true');
 
     buttons[1].click();

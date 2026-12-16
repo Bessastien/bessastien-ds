@@ -1,0 +1,28 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import Wall from './accueil-murs.html?raw';
+
+<Meta title="Accueil" />
+
+<div className="bs-welcome" dangerouslySetInnerHTML={{ __html: Wall }} />
+
+# Le design system de bessastien.fr
+
+Des formes douces, des couleurs bonbon et des éléments un peu penchés, comme de la pâte à modeler. Rien de dur, pas de relief agressif.
+
+Ce Storybook montre tout ce qui sert à construire le hub, le portfolio et le lab : les **fondations** (couleurs, polices, formes) et les **composants** prêts à l'emploi. Chaque composant a sa page de documentation et ses variantes, et le bouton **Thème** en haut passe tout en mode nuit.
+
+## Les règles du style
+
+- **Coiny** pour les titres, **Outfit** pour le texte.
+- Des pastels pour les surfaces, l'encre pour le texte, la tomate pour ce qui demande une action.
+- Jamais deux coins identiques sur une carte ou un mur.
+- Une légère inclinaison, qui se redresse quand on passe la souris.
+- Les animations respectent « réduire les animations ».
+
+## Utiliser la bibliothèque
+
+```bash
+bun add bessastien-ds
+```
+
+Le mode d'emploi complet est dans le [README sur GitHub](https://github.com/Bessastien/bessastien-ds).
