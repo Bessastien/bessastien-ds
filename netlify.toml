@@ -1,4 +1,5 @@
 # Storybook en ligne sur ds.bessastien.fr
+# Les en-têtes de sécurité sont générés dans storybook-static/_headers (scripts/security-headers.mjs).
 # Bun est lancé explicitement, pour ne pas dépendre de la détection automatique de Netlify.
 [build]
   command = "npx -y bun@1.3.11 install --frozen-lockfile && npx -y bun@1.3.11 run build-storybook"

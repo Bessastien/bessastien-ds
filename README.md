@@ -16,11 +16,19 @@ C'est une bibliothèque Angular (composants standalone, signals) avec sa vitrine
 bun add bessastien-ds
 ```
 
-Ajoute les polices dans `index.html` :
+Installe les polices, hébergées avec ton site (pas de Google Fonts) :
 
-```html
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link href="https://fonts.googleapis.com/css2?family=Coiny&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet" />
+```bash
+bun add @fontsource/coiny @fontsource/outfit
+```
+
+Puis importe-les dans ta feuille de styles :
+
+```css
+@import '@fontsource/coiny/400.css';
+@import '@fontsource/outfit/400.css';
+@import '@fontsource/outfit/600.css';
+@import '@fontsource/outfit/700.css';
 ```
 
 Charge les styles dans `angular.json` (`styles`) :

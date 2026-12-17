@@ -1,3 +1,7 @@
+import '@fontsource/coiny/400.css';
+import '@fontsource/outfit/400.css';
+import '@fontsource/outfit/600.css';
+import '@fontsource/outfit/700.css';
 import { definePreview } from '@storybook/angular-vite';
 import addonA11y from '@storybook/addon-a11y';
 import addonDocs from '@storybook/addon-docs';
@@ -35,7 +39,7 @@ export default definePreview({
     layout: 'padded',
     docs: { theme: bsTheme, page: DocsPage },
     options: {
-      storySort: { order: ['Accueil', 'Fondations', 'Composants'] },
+      storySort: { order: ['Accueil', 'Fondations', 'Composants', 'Mentions légales'] },
     },
     backgrounds: { disable: true },
     controls: {
